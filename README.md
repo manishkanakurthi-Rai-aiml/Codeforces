@@ -1,2 +1,12 @@
-# Codeforces
-My solutions to Codeforces programming problems using Python and C++
+
+# Codeforces Solutions
+
+My solutions to programming problems from Codeforces.
+
+I solve problems using Python and C++.
+
+## Problem Index
+
+| Problem | Name | Language | Solution |
+|---|---|---|---|
+| 50A | Domino Piling | Python | [50A](50A/README.md) |
