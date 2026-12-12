@@ -10,3 +10,4 @@ I solve problems using Python and C++.
 | Problem | Name | Language | Solution |
 |---|---|---|---|
 | 50A | Domino Piling | Python | [50A](50A/README.md) |
+| 263A | Beautiful Matrix | Python | [263A](263A/README.md) |
