@@ -11,3 +11,4 @@ I solve problems using Python and C++.
 |---|---|---|---|
 | 50A | Domino Piling | Python | [50A](50A/README.md) |
 | 263A | Beautiful Matrix | Python | [263A](263A/README.md) |
+| 112A | Petya and Strings | Python | [112A](112A-Petya-and-Strings/README.md) |
