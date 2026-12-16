@@ -12,7 +12,7 @@ You are given a sequence of stones, each having a colour represented by a charac
 
 1. Read the number of stones `t` and the string `s`.
 2. Initialize a counter `n = 0`.
-3. Traverse the string using a loop, checking each character against the next character.
+3. Traverse the string using a loop, comparing each character with the next character.
 4. If two adjacent characters are equal, increment the counter.
 5. Print the counter.
 
@@ -23,10 +23,11 @@ Linear Traversal (String Comparison)
 ## Complexity Analysis
 
 - **Time Complexity: O(n)** – We traverse the string once and compare adjacent characters.
-- **Space Complexity: O(1)** – We use only a constant amount of extra space for the counter and loop variable, excluding the input string.
+- **Space Complexity: O(1)** – We use constant extra space for the counter and loop variable, excluding the input string.
 
 ## C++ Solution
 
+```cpp
 #include<iostream>
 #include<string>
 using namespace std;
@@ -48,3 +49,8 @@ int main()
     cout<<n;
     return 0;
 }
+```
+
+## Separate Solution File
+
+[View solution.cpp](solution.cpp)
