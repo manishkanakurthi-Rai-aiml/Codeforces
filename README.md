@@ -14,3 +14,4 @@ I solve problems using Python and C++.
 | 112A | Petya and Strings | Python | [112A](112A-Petya-and-Strings/README.md) |
 | 339A | Helpful Maths | C++| [339A](339A/README.md) |
 | 266A | Stones on the Table | C++ | [266A](266A/README.md) |
+| 344A | Magnets | C++ | [344A](344A/README.md) |
