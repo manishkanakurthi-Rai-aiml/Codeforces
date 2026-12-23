@@ -15,3 +15,4 @@ I solve problems using Python and C++.
 | 339A | Helpful Maths | C++| [339A](339A/README.md) |
 | 266A | Stones on the Table | C++ | [266A](266A/README.md) |
 | 344A | Magnets | C++ | [344A](344A/README.md) |
+| 381A | Sereja and Dima | C++ | [381A](381A/README.md) |
